@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 前端开发工程师</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <span class="nav-logo">个人简历</span>
+            <ul class="nav-menu">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 头部区域 -->
+    <header class="hero" id="about">
+        <div class="hero-content">
+            <div class="avatar">张</div>
+            <h1>张三</h1>
+            <p class="subtitle">求职意向：前端开发工程师</p>
+            <p class="intro">热爱前端开发，正在寻找一个能让我不断学习和成长的机会。熟悉 HTML、CSS、JavaScript 基础，能够独立完成简单的页面开发。</p>
+            <a href="#contact" class="btn-primary">联系我</a>
+        </div>
+    </header>
+
+    <!-- 基本信息 -->
+    <section class="section info-section">
+        <h2 class="section-title">基本信息</h2>
+        <div class="info-grid">
+            <div class="info-item">
+                <span class="info-label">学历</span>
+                <span class="info-value">本科 / 计算机科学与技术</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">毕业时间</span>
+                <span class="info-value">2026 年 6 月</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">所在地</span>
+                <span class="info-value">广东省广州市</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">期望薪资</span>
+                <span class="info-value">面议</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section class="section skills-section" id="skills">
+        <h2 class="section-title">专业技能</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🔤</div>
+                <h3>HTML</h3>
+                <p>熟悉语义化标签，能够编写结构清晰的页面</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>掌握 Flexbox、Grid 布局，了解响应式设计</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚙️</div>
+                <h3>JavaScript</h3>
+                <p>理解 DOM 操作、事件处理，能实现基本交互</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📱</div>
+                <h3>响应式布局</h3>
+                <p>能够适配不同屏幕尺寸的页面排版</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目 -->
+    <section class="section projects-section" id="projects">
+        <h2 class="section-title">项目经历</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <h3>个人博客页面</h3>
+                <p class="project-tech">HTML / CSS / JavaScript</p>
+                <p class="project-desc">使用 HTML 和 CSS 搭建的静态博客页面，包含文章列表和简单的内容展示功能。通过 JavaScript 实现了文章筛选功能。</p>
+            </div>
+            <div class="project-card">
+                <h3>待办事项应用</h3>
+                <p class="project-tech">HTML / CSS / JavaScript</p>
+                <p class="project-desc">一个简单的任务管理工具，支持添加、删除和标记完成任务。使用 localStorage 实现数据持久化存储。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title">联系方式</h2>
+        <div class="contact-content">
+            <div class="contact-info">
+                <p>📧 邮箱：zhangsan@example.com</p>
+                <p>📱 电话：138-0000-0000</p>
+                <p>💬 微信：zhangsan_wx</p>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <input type="text" id="name" placeholder="您的姓名" required>
+                <input type="email" id="email" placeholder="您的邮箱" required>
+                <textarea id="message" rows="4" placeholder="留言内容" required></textarea>
+                <button type="submit" class="btn-primary">发送留言</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>感谢您花时间查看我的简历，期待与您交流！</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

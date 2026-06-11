@@ -1,0 +1,324 @@
+/* ===== 基础重置 ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f0f8fa;
+}
+
+/* ===== 导航栏 ===== */
+.navbar {
+    background-color: #b2ebf2;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.nav-container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+}
+
+.nav-logo {
+    font-size: 18px;
+    font-weight: bold;
+    color: #007c91;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #007c91;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.nav-menu a:hover {
+    color: #005662;
+}
+
+/* ===== 头部 ===== */
+.hero {
+    background: linear-gradient(135deg, #e0f7fa 0%, #e3f2fd 50%, #bbdefb 100%);
+    text-align: center;
+    padding: 64px 20px 56px;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #4dd0e1;
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 80px;
+    margin: 0 auto 20px;
+}
+
+.hero h1 {
+    font-size: 28px;
+    color: #01579b;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #00838f;
+    margin-bottom: 16px;
+}
+
+.intro {
+    max-width: 520px;
+    margin: 0 auto 28px;
+    font-size: 14px;
+    color: #555;
+}
+
+.btn-primary {
+    display: inline-block;
+    padding: 10px 32px;
+    background-color: #4dd0e1;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 24px;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #00acc1;
+}
+
+/* ===== 通用板块 ===== */
+.section {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 48px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 22px;
+    color: #01579b;
+    margin-bottom: 32px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    background-color: #80deea;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ===== 基本信息 ===== */
+.info-section {
+    background-color: #e3f2fd;
+    margin-top: 32px;
+    border-radius: 12px;
+    max-width: 860px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.info-item {
+    background-color: #fff;
+    padding: 16px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 4px solid #80deea;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #00838f;
+    font-size: 14px;
+}
+
+.info-value {
+    color: #555;
+    font-size: 14px;
+}
+
+/* ===== 技能 ===== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.skill-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 24px 16px;
+    text-align: center;
+    border-top: 3px solid #80deea;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(77, 208, 225, 0.2);
+}
+
+.skill-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    color: #01579b;
+    margin-bottom: 8px;
+}
+
+.skill-card p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* ===== 项目 ===== */
+.projects-section {
+    background-color: #e0f7fa;
+    border-radius: 12px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.project-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    border-left: 4px solid #64b5f6;
+}
+
+.project-card h3 {
+    font-size: 17px;
+    color: #01579b;
+    margin-bottom: 6px;
+}
+
+.project-tech {
+    font-size: 13px;
+    color: #4dd0e1;
+    margin-bottom: 10px;
+}
+
+.project-desc {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ===== 联系 ===== */
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.contact-info p {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px 14px;
+    border: 1px solid #b2ebf2;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s;
+    background-color: #f9feff;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #4dd0e1;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* ===== 页脚 ===== */
+.footer {
+    background-color: #b2ebf2;
+    text-align: center;
+    padding: 24px 20px;
+    color: #007c91;
+    font-size: 14px;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 768px) {
+    .skills-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-content {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-menu {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+}
